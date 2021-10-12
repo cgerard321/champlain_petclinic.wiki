@@ -11,7 +11,9 @@ Start by running these commands: <br/>
 
 Testing urls:
 <br/> http://localhost:8080/#!/owners/
+<br/> http://localhost:8080/#!/owners/new
 <br/> http://localhost:8080/#!/owners/details/#
+<br/> http://localhost:8080/#!/owners/details/#/new-pet
 
 ## 2. Implementations
 <ul>
