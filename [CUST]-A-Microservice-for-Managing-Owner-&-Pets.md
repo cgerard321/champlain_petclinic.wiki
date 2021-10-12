@@ -1,5 +1,5 @@
 #  Customer Service
-* Goal : Manage customer and pet information inside the PetClinic
+* Goal : Manage owner and pet information inside the PetClinic
 * Worktime : 6 weeks
 
 ## 1. Getting Started
@@ -9,15 +9,17 @@ Start by running these commands: <br/>
 <code>docker-compose build</code> <br/>
 <code>docker-compose up -d</code> <br/>
 
-Testing url: http://localhost:8080/#!/owners/*/pets/
+Testing urls:
+<br/> http://localhost:8080/#!/owners/
+<br/> http://localhost:8080/#!/owners/details/#
 
 ## 2. Implementations
 <ul>
-<h3> Customer Methods: </h3>
-<li> Create Customer </li>
-<li> Read Customer </li>
-<li> Update Customer </li>
-<li> Delete Customer </li>
+<h3> Owner Methods: </h3>
+<li> Create Owner </li>
+<li> Read Owner </li>
+<li> Update Owner </li>
+<li> Delete Owner </li>
 </ul>
 
 <ul>
