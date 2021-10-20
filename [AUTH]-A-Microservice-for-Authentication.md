@@ -17,20 +17,12 @@ Testing urls:
 
 ## 2. Implementations
 <ul>
-<h3> Owner Methods: </h3>
-<li> Create Owner </li>
-<li> Read Owner </li>
-<li> Update Owner </li>
-<li> Delete Owner </li>
+<h3> Authentication: </h3>
+<li> Registration </li>
+<li> Login </li>
+<li> Reset Password </li>
 </ul>
 
-<img src="https://imgur.com/8DYCfHz.jpg" alt="New Owner Page" width="1000"/>
+<!-- <img src="" alt="" width="1000"/> -->
 
-<ul>
-<h3> Pet Methods: </h3>
-<li> Create Pet </li>
-<li> Read Pet </li>
-<li> Delete Pet </li>
-</ul>
 
-<img src="https://imgur.com/kixa6Cf.jpg" alt="New Pet Page" width="1000"/>
