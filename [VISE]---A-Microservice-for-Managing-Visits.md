@@ -1,28 +1,106 @@
-# Visits Service
- **Last Updated by :** Andrian Zberea  
- **On the date :** 10/12/2021
+# Visits Microservice
+ **Last Updated by :** Brandon Thorng
+
+ **On the date :** 10/24/2021
 ***
 
-### A short description of our service 
-* Goal : Manage visits as a customer or as an employee of the PetClinic
-* Worktime : 6 weeks
+## What is the purpose of the Visits service?
+The goal of the visits service is to **enable the management of visits** in the PetClinic. 
 
-## _1- Getting Started_
-> 
-Below is the list of commands needed to run the project from Git/GitBash
-1. `./gradlew build`
-1. `docker-compose build`
-1. `docker-compose up -d`
-> For testing purposes you may access our custom url through http://localhost:8080/#!/owners/*/pets/7/visits
+What this entails is being able to perform multiple tasks such as...
+* Adding a new visit
+* Deleting an existing visit
+* Cancelling an existing visit
+* Updating an existing visit
+* Viewing existing visits
 
-> **Or** through the owner tab , selecting an owner and then clicking the **"add a visit button"** 
-![](https://media.discordapp.net/attachments/887076123710738446/897497316183932948/unknown.png)
+All of these features are easily accessible through our Add Visit form.
 
-## _2- Listing the Functionalities_
+## Dependencies
+* API Service
+* Customer Service
 
-* Adding, Deleting , Modifying a Visit
-* Accessing a custom Calendar UI
-* Viewing visits details , Viewing visits according the the availabilities of the Veterinarians
-![Showing Visits Page](https://media.discordapp.net/attachments/887076123710738446/897500566228463636/unknown.png?width=883&height=613)
-![CALENDAR UI](https://media.discordapp.net/attachments/887076123710738446/897504881282281482/unknown.png)
-## _3- Depicting the Architecture_
+As the Visits service involves customer's and visits for their pets our main dependency is on the Customer service. The API service is necessary to access our form and to properly send and receive HTTP requests.
+
+While not necessary, creating a visit also entails creating a corresponding bill for a visit, if you wish to observe this feature, the Billing service must be running.
+
+## Swagger
+To view the full list of possible API requests, please navigate to `http://localhost:8080/swagger-ui/#/`, otherwise here are all our possible requests from API.
+![](https://cdn.discordapp.com/attachments/773692810649927690/901897770670100561/unknown.png)
+
+For our service's requests specifically, please navigate to `localhost:7001/swagger-ui/#` when running the in-memory version.
+![](https://cdn.discordapp.com/attachments/773692810649927690/901900639582433411/unknown.png)
+
+# 1. Navigating to our form
+If you are accessing the page from the Docker container please use `localhost:8080` to navigate to the homepage
+
+If it is from the in-memory then please use `localhost:7000` instead
+### From the navigation bar at the top, select Owners > Owners to navigate to the Owners page
+![](https://cdn.discordapp.com/attachments/773692810649927690/901882569782603827/unknown.png)
+### Once here, please select any owner
+![](https://cdn.discordapp.com/attachments/773692810649927690/901883205739745411/unknown.png)
+### Then, select the Add Visit button under any of the owner's pets
+![](https://cdn.discordapp.com/attachments/773692810649927690/901883472682033172/unknown.png)
+### Congratulations! You have now made it to our form
+![](https://cdn.discordapp.com/attachments/773692810649927690/901884412461989898/unknown.png)
+
+# 2. Form features
+As mentioned above, the form supports adding a visit, changing its cancellation status, deleting a visit and updating a visit.
+
+## Extra features
+### An extra feature of the form is the Notification area. Once an action is performed, a notification will appear based on whether the action succeeded or not.
+![](https://cdn.discordapp.com/attachments/773692810649927690/901892511436537926/unknown.png)
+### An extra feature of the form is clickable column header's to sort the previous or upcoming visits table
+![](https://cdn.discordapp.com/attachments/773692810649927690/901896306975465513/unknown.png)
+
+## Adding a new visit
+To add a new visit, you will have to fill out each field on the form before proceeding.
+### 1. Select a veterinarian
+![](https://cdn.discordapp.com/attachments/773692810649927690/901888970491826206/unknown.png)
+### 2. Select a visit type
+![](https://cdn.discordapp.com/attachments/773692810649927690/901889082567843850/unknown.png)
+### 3. Select a date (temporary)
+![](https://cdn.discordapp.com/attachments/773692810649927690/901889335979286568/unknown.png)
+### 4. Add a description
+![](https://cdn.discordapp.com/attachments/773692810649927690/901889475557347328/unknown.png)
+### 5. Click on Add New Visit
+![](https://cdn.discordapp.com/attachments/773692810649927690/901889856811200553/unknown.png)
+### 6. Confirm the action
+![](https://cdn.discordapp.com/attachments/773692810649927690/901892716294725632/unknown.png)
+### 7. The visit has now been added
+![](https://cdn.discordapp.com/attachments/773692810649927690/901890247489634305/unknown.png)
+
+## Editing a visit
+Editing a visit is very easy and intuitive. Simply select 'Edit Visit' on the visit you wish to modify and submit the changed information.
+### 1. Navigate to the Upcoming or Previous visits table
+![](https://cdn.discordapp.com/attachments/773692810649927690/901893213273591899/unknown.png)
+### 2. Select 'Edit Visit' on the visit you wish to update, the form above will be updated to represent the visit
+![](https://cdn.discordapp.com/attachments/773692810649927690/901895611576631296/unknown.png)
+### 3. Change the information about the visit and then click 'Update Visit'
+![](https://cdn.discordapp.com/attachments/773692810649927690/901895497235701760/unknown.png)
+### 4. Confirm the action
+![](https://cdn.discordapp.com/attachments/773692810649927690/901895860105912370/unknown.png)
+### 5. The visit is now updated
+![](https://cdn.discordapp.com/attachments/773692810649927690/901895937352413244/unknown.png)
+
+## Deleting an existing visit
+Deleting a visit is very simple, simply locate the existing record in the table and select 'Delete visit'.
+### 1. Navigate to the Upcoming or Previous visits table
+![](https://cdn.discordapp.com/attachments/773692810649927690/901893213273591899/unknown.png)
+### 2. Click 'Delete visit' on the visit that you want to delete
+![](https://cdn.discordapp.com/attachments/773692810649927690/901893406291263529/unknown.png)
+### 3. Confirm the action
+![](https://cdn.discordapp.com/attachments/773692810649927690/901893559836356658/unknown.png)
+### 4. The visit has now been deleted
+![](https://cdn.discordapp.com/attachments/773692810649927690/901893789956841492/unknown.png)
+
+## Cancelling/Reverting cancel on a visit
+Cancelling a visit is very similar to deleting it, simply locate the existing record in the table and select 'Cancel' or 'Revert Cancel'.
+### 1. Navigate to the Upcoming or Previous visits table
+![](https://cdn.discordapp.com/attachments/773692810649927690/901893213273591899/unknown.png)
+### 2. Select 'Cancel' on the visit you wish to cancel
+![](https://cdn.discordapp.com/attachments/773692810649927690/901894329767972974/unknown.png)
+### 3. Confirm the action
+![](https://cdn.discordapp.com/attachments/773692810649927690/901894553601208340/unknown.png)
+### 4. The visit has now been cancelled
+![](https://cdn.discordapp.com/attachments/773692810649927690/901894616561893416/unknown.png)
