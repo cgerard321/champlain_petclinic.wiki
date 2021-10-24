@@ -56,5 +56,5 @@ Built into Spring, Spring Security was used for the registration and login.
 ### <br/> Retrofit 2
 Retrofit turns your HTTP API into a Java interface. It allows to make a synchronous or asynchronous HTTP request to the remote webserver.
 
-![Users](https://imgur.com/a/Z2mckb6)
-![Admin](https://imgur.com/a/FQbhWpx)
+![Users](https://ibb.co/w4BMRPc)
+![Admin](https://ibb.co/cYrvnqR)
