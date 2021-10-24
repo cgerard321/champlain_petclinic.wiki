@@ -1,4 +1,5 @@
 # Visits Microservice
+Worktime: 6 weeks
 Managed by: Lovepreet Bains, Brandon Thorng, Andrian Zberea, Adam Mihajlovic, Jean-Christophe Benoit, Nicolas Espitalier
 
 A service dedicated to the management and creation of visits.
@@ -18,6 +19,16 @@ Each pet in the PetClinic is able to have visits assigned, edited or removed fro
 * Viewing existing visits
 
 All of these features are easily accessible through our Add Visit form.
+
+## Definition of done for our service
+The criteria for our service to be considered complete are as follows...
+* Our service and our form are able to perform all features mentioned above
+* The API is able to properly receive requests related to our service
+* Errors are handled gracefully
+* Requests to our service are handled
+* Our service is secured through the use of DTOs
+* Our service has full code-coverage
+* Our wiki covers the usage of all our features
 
 ## Implementation
 The Visit service is built on a three-tier micro service architecture using Gradle, SpringBoot and MySQL and it is deployable on Docker.
