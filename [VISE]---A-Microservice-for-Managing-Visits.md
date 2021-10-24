@@ -1,8 +1,9 @@
 # Visits Microservice
-Worktime: 6 weeks
-Managed by: Lovepreet Bains, Brandon Thorng, Andrian Zberea, Adam Mihajlovic, Jean-Christophe Benoit, Nicolas Espitalier
+**Purpose:** A service dedicated to the management and creation of visits.
 
-A service dedicated to the management and creation of visits.
+**Managed by:** Lovepreet Bains, Brandon Thorng, Andrian Zberea, Adam Mihajlovic, Jean-Christophe Benoit, Nicolas Espitalier
+
+**Worktime:** 6 weeks
 
 ***
 
