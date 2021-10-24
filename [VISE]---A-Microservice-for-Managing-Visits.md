@@ -31,26 +31,38 @@ To view the full list of possible API requests, please navigate to `http://local
 For our service's requests specifically, please navigate to `localhost:7001/swagger-ui/#` when running the in-memory version.
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901900639582433411/unknown.png)
 
-# 1. Navigating to our form
+# Navigating to our form
 If you are accessing the page from the Docker container please use `localhost:8080` to navigate to the homepage
 
 If it is from the in-memory then please use `localhost:7000` instead
-### From the navigation bar at the top, select Owners > Owners to navigate to the Owners page
+### 1. Homepage to Owners
+From the navigation bar at the top, select Owners > Owners to navigate to the Owners page
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901882569782603827/unknown.png)
-### Once here, please select any owner
+### 2. Owner's to specific owner
+Once here, please select any owner
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901883205739745411/unknown.png)
-### Then, select the Add Visit button under any of the owner's pets
+### 3. Add Visit on owner's pet
+Then, select the Add Visit button under any of the owner's pets
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901883472682033172/unknown.png)
-### Congratulations! You have now made it to our form
+### 4. Visit Form reached
+Congratulations! You have now made it to our form
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901884412461989898/unknown.png)
 
-# 2. Form features
+# Form features
 As mentioned above, the form supports adding a visit, changing its cancellation status, deleting a visit and updating a visit.
 
 ## Extra features
-### An extra feature of the form is the Notification area. Once an action is performed, a notification will appear based on whether the action succeeded or not.
+### Notifications
+An extra feature of the form is the Notification area. Once an action is performed, a notification will appear based on whether the action succeeded or not.
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901892511436537926/unknown.png)
-### An extra feature of the form is clickable column header's to sort the previous or upcoming visits table
+### Sorting table by column headers
+An extra feature of the form is clickable column header's to sort the previous or upcoming visits table
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901896306975465513/unknown.png)
 
 ## Adding a new visit
