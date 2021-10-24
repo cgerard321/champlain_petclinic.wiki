@@ -44,7 +44,7 @@ curl -X POST http://localhost:8080/api/gateway/users -H 'Content-Type: applicati
 <li> Reset Password </li>
 </ul>
 
-![Signup page](https://imgur.com/a/ruYQOwZ)
+![Signup page](https://ibb.co/56C7jP1)
 
 ## 3. Technology Used
 ### <br/> JWT/JWS
