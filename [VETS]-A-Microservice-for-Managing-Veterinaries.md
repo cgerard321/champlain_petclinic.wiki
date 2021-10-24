@@ -29,10 +29,11 @@ For only testing our vet service implementation in the front-end: <br/>
 <br/> http://localhost:8080/#!/vets/{vetId}/edit
 <img src="https://media.discordapp.net/attachments/885906231796068363/901905382249746452/unknown.png?width=1845&height=910" alt="Edit vet page" width="1000"/>
 ## 3. Implementations (service endpoints)
-<h3>All service endpoints:<h3>
+### All service endpoints:
 <img src="https://media.discordapp.net/attachments/765325264250339401/901907577439420496/unknown.png?width=1440&height=495" width="1000"/>
+
+### Vets Methods:
 <ul>
-<h3> Vets Methods: </h3>
 <li> Get all Vets <b>(GET)</b></li>
 http://localhost:8080/#!/vets<br/>
 <img src="https://media.discordapp.net/attachments/765325264250339401/901910084169400330/unknown.png?width=1228&height=676" width="1000"/>
