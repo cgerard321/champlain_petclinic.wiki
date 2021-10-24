@@ -45,11 +45,12 @@ Unit testing is done and ensured with the use of Jacoco, JUnit 5, Mockito, and H
 ### Required
 * API-Gateway service
 * Customer service
+* Authentication service
 
 ### Optional
 * Billing service
 
-As the Visits service involves customer's and visits for their pets our main dependency is on the Customer service. The API service is necessary to access our form and to properly send and receive HTTP requests.
+As the Visits service involves customer's and visits for their pets our main dependency is on the Customer service. The API service is necessary to access our form and to properly send and receive HTTP requests. Authentication service is necessary to log into the website.
 
 While not necessary, creating a visit also entails creating a corresponding bill for a visit, if you wish to observe this feature, the Billing service must be running.
 
