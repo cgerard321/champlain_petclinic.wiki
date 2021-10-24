@@ -44,7 +44,7 @@ curl -X POST http://localhost:8080/api/gateway/users -H 'Content-Type: applicati
 <li> Reset Password </li>
 </ul>
 
-![Signup page](https://ibb.co/56C7jP1)
+<a href="https://ibb.co/56C7jP1"><img src="https://i.ibb.co/9NBM47p/signup.png" alt="signup" border="0"></a>
 
 ## 3. Technology Used
 ### <br/> JWT/JWS
@@ -56,5 +56,8 @@ Built into Spring, Spring Security was used for the registration and login.
 ### <br/> Retrofit 2
 Retrofit turns your HTTP API into a Java interface. It allows to make a synchronous or asynchronous HTTP request to the remote webserver.
 
-![Users](https://ibb.co/w4BMRPc)
-![Admin](https://ibb.co/cYrvnqR)
+<a href="https://ibb.co/w4BMRPc"><img src="https://i.ibb.co/rHF4mzd/users.png" alt="users" border="0"></a>
+<a href="https://ibb.co/cYrvnqR"><img src="https://i.ibb.co/J3sdJZ8/admins.png" alt="admins" border="0"></a>
+<a href="https://ibb.co/qJ4xwKG"><img src="https://i.ibb.co/Y0KbGm9/info.png" alt="info" border="0"></a>
+
+
