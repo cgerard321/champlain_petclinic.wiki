@@ -41,8 +41,12 @@ The visits are served to other services with the use of DTOs that omit the datab
 Unit testing is done and ensured with the use of Jacoco, JUnit 5, Mockito, and Hamcrest libraries. End-to-end testing is accomplished through the use of Selenium.
 
 ## Dependencies
-* API Service
-* Customer Service
+### Required
+* API-Gateway service
+* Customer service
+
+### Optional
+* Billing service
 
 As the Visits service involves customer's and visits for their pets our main dependency is on the Customer service. The API service is necessary to access our form and to properly send and receive HTTP requests.
 
