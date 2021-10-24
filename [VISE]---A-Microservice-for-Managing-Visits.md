@@ -1,13 +1,16 @@
 # Visits Microservice
- **Last Updated by :** Brandon Thorng
+Managed by: Lovepreet Bains, Brandon Thorng, Andrian Zberea, Adam Mihajlovic, Jean-Christophe Benoit, Nicolas Espitalier
 
- **On the date :** 10/24/2021
+A service dedicated to the management and creation of visits.
+
 ***
 
 ## What is the purpose of the Visits service?
-The goal of the visits service is to **enable the management of visits** in the PetClinic. 
+The goal of the visits service is to manage the entire aspect of visits in the PetClinic.
 
-What this entails is being able to perform multiple tasks such as...
+Each pet in the PetClinic is able to have visits assigned, edited or removed from the pet.
+
+**Features of our service include...**
 * Adding a new visit
 * Deleting an existing visit
 * Cancelling an existing visit
@@ -15,6 +18,14 @@ What this entails is being able to perform multiple tasks such as...
 * Viewing existing visits
 
 All of these features are easily accessible through our Add Visit form.
+
+## Implementation
+The Visit service is built on three-tier micro service architecture.
+
+The main way that our service is used is through the Visit form hosted on the API where you will be able to perform numerous visit-related actions on a specific pet.
+
+
+The visits are served to other services with the use of DTOs that omit the database ID of a visit and instead opts for a Public Business ID, ensuring that we are safely and securely sending out a visit's information without exposing vital information like the visit's database row.
 
 ## Dependencies
 * API Service
