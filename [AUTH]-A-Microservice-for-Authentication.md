@@ -25,4 +25,11 @@ Testing urls:
 
 <!-- <img src="" alt="" width="1000"/> -->
 
-
+## 3. Technology Used
+### <br/> JWT/JWS
+<br/> JSON Web Token is a way of representing claims which are name-value pairs into a JSON object. JSON Web Signature is a mechanism for transferring JWT payload between two parties with guarantee for Integrity.
+### <br/> BCrypt
+<br/> BCrypt was used for password encryption.
+### <br/> Spring Security
+<br/> Built into Spring, Spring Security was used for the registration and login. 
+### <br/> Retrofit 2
