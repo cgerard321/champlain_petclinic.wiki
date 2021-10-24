@@ -20,12 +20,14 @@ Each pet in the PetClinic is able to have visits assigned, edited or removed fro
 All of these features are easily accessible through our Add Visit form.
 
 ## Implementation
-The Visit service is built on three-tier micro service architecture.
+The Visit service is built on a three-tier micro service architecture using Gradle, SpringBoot and MySQL and it is deployable on Docker.
 
 The main way that our service is used is through the Visit form hosted on the API where you will be able to perform numerous visit-related actions on a specific pet.
 
 
 The visits are served to other services with the use of DTOs that omit the database ID of a visit and instead opts for a Public Business ID, ensuring that we are safely and securely sending out a visit's information without exposing vital information like the visit's database row.
+
+Unit testing is done and ensured with the use of Jacoco, JUnit 5, Mockito, and Hamcrest libraries. End-to-end testing is accomplished through the use of Selenium.
 
 ## Dependencies
 * API Service
@@ -37,9 +39,11 @@ While not necessary, creating a visit also entails creating a corresponding bill
 
 ## Swagger
 To view the full list of possible API requests, please navigate to `http://localhost:8080/swagger-ui/#/`, otherwise here are all our possible requests from API.
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901897770670100561/unknown.png)
 
 For our service's requests specifically, please navigate to `localhost:7001/swagger-ui/#` when running the in-memory version.
+
 ![](https://cdn.discordapp.com/attachments/773692810649927690/901900639582433411/unknown.png)
 
 # Navigating to our form
