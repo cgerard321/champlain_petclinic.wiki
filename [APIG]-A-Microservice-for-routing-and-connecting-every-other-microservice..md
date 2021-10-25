@@ -3,12 +3,12 @@
 * Worktime: 6 weeks.
 
 ## 1. Getting Started
-Start by running these commands:
-`./gradlew build`
-`docker-compose build`
-`docker-compose up -d`
-For testing the composite, you may run the test_all.bash:
-`./test_all.bash`
+Start by running these commands:<br/>
+`./gradlew build`<br/>
+`docker-compose build`<br/>
+`docker-compose up -d`<br/><br/>
+For testing the composite, you may run the test_all.bash:<br/>
+`./test_all.bash`<br/>
 
 ## 2. Testing urls
 Please refer to the other microservices for the different URLs.
