@@ -41,6 +41,15 @@ The visits are served to other services with the use of DTOs that omit the datab
 
 Unit testing is done and ensured with the use of Jacoco, JUnit 5, Mockito, and Hamcrest libraries. End-to-end testing is accomplished through the use of Selenium.
 
+## Finding the Selenium Tests
+The tests for the VISE service can be found at https://github.com/cgerard321/champlain_petclinic_selenium
+using the path **champlain_petclinic_selenium/src/test/java/com/petclinic/selenium/seleniumtest/visit/**
+
+In there are included tests for deleting,creating, cancelling as well as for the calendar UI itself. 
+
+
+Note: For the tests to be run, our service must be built.
+
 ## Dependencies
 ### Required
 * API-Gateway service
