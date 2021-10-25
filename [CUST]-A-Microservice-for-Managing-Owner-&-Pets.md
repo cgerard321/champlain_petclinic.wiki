@@ -6,31 +6,24 @@
 
 Start by running these commands: <br/>
 <code>./gradlew build</code> <br/>
-<code>docker-compose build</code> <br/>
-<code>docker-compose up -d</code> <br/>
-
-Testing urls:
-<br/> http://localhost:8080/#!/owners/
-<br/> http://localhost:8080/#!/owners/new
-<br/> http://localhost:8080/#!/owners/details/#
-<br/> http://localhost:8080/#!/owners/details/#/new-pet
+<code>docker-compose build api-gateway</code> <br/>
+<code>docker-compose up -d api-gateway</code> <br/>
+<code>docker-compose build cust</code> <br/>
+<code>docker-compose up -d cust</code> <br/>
 
 ## 2. Implementations
-<ul>
-<h3> Owner Methods: </h3>
-<li> Create Owner </li>
-<li> Read Owner </li>
-<li> Update Owner </li>
-<li> Delete Owner </li>
-</ul>
+### Testing URLs:
+http://localhost:8080/#!/owners - **GET ALL OWNERS**
+<br/> <img alt="owners" src="https://imgur.com/JeainJK.png" height="420">
+<br/> http://localhost:8080/#!/owners/new - **CREATE OWNER**
+<br/> <img alt="owners-new" src="https://imgur.com/KmnXqL4.png" height="420">
+<br/> http://localhost:8080/#!/owners/details/1 - **GET OWNER**
+<br/> <img alt="owners-details" src="https://imgur.com/Ic9x1GW.png" height="420">
+<br/> http://localhost:8080/#!/owners/1/edit - **EDIT OWNER**
+<br/> <img alt="owners-edit" src="https://imgur.com/UCN8Ic6.png" height="420">
+<br/> http://localhost:8080/#!/owners/1/delete - **DELETE OWNER**
+<br/> <img alt="owners-delete" src="https://imgur.com/sfbSAdP.png" height="420">
+<br/> http://localhost:8080/#!/owners/1/pet/1 - **DELETE PET**
+<br/> <img alt="pet-delete" src="https://imgur.com/jIUxRp6.png" height="420">
 
-<img src="https://imgur.com/8DYCfHz.jpg" alt="New Owner Page" width="1000"/>
-
-<ul>
-<h3> Pet Methods: </h3>
-<li> Create Pet </li>
-<li> Read Pet </li>
-<li> Delete Pet </li>
-</ul>
-
-<img src="https://imgur.com/kixa6Cf.jpg" alt="New Pet Page" width="1000"/>
+## 3. 
