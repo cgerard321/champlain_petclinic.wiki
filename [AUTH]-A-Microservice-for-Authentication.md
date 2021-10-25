@@ -34,6 +34,7 @@ curl http://localhost:8080/api/gateway/users/1
 curl -X DELETE http://localhost:8080/api/gateway/users/1
 curl -X PUT http://localhost:8080/api/gateway/users/1 -H 'Content-Type: application/json' -d '{"username":"jaylapuckUpd","password":"Cyberlife23$","email":"kaoal@gmail.com"}}'
 curl -X POST http://localhost:8080/api/gateway/users -H 'Content-Type: application/json' -d '{"username":"jaylapuckUpdated","password":"Cyberlife24$","email":"kaoal@gmail.com"}'
+curl http://localhost:8080/users/verification/<JWT>
 
 ```
 ## 2. Implementations
