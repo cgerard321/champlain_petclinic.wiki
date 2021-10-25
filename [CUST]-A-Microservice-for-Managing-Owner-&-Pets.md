@@ -8,8 +8,8 @@ Start by running these commands: <br/>
 <code>./gradlew build</code> <br/>
 <code>docker-compose build api-gateway</code> <br/>
 <code>docker-compose up -d api-gateway</code> <br/>
-<code>docker-compose build cust</code> <br/>
-<code>docker-compose up -d cust</code> <br/>
+<code>docker-compose build customers</code> <br/>
+<code>docker-compose up -d customers</code> <br/>
 
 ## 2. Implementations
 ### Testing URLs:
