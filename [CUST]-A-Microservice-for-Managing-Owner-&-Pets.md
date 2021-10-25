@@ -15,15 +15,13 @@ Start by running these commands: <br/>
 ### Testing URLs:
 http://localhost:8080/#!/owners - **GET ALL OWNERS**
 <br/> <img alt="owners" src="https://imgur.com/JeainJK.png" height="420">
-<br/> http://localhost:8080/#!/owners/new - **CREATE OWNER**
+<br/><br/> http://localhost:8080/#!/owners/new - **CREATE OWNER**
 <br/> <img alt="owners-new" src="https://imgur.com/KmnXqL4.png" height="420">
-<br/> http://localhost:8080/#!/owners/details/1 - **GET OWNER**
+<br/><br/> http://localhost:8080/#!/owners/details/1 - **GET OWNER**
 <br/> <img alt="owners-details" src="https://imgur.com/Ic9x1GW.png" height="420">
-<br/> http://localhost:8080/#!/owners/1/edit - **EDIT OWNER**
+<br/><br/> http://localhost:8080/#!/owners/1/edit - **EDIT OWNER**
 <br/> <img alt="owners-edit" src="https://imgur.com/UCN8Ic6.png" height="420">
-<br/> http://localhost:8080/#!/owners/1/delete - **DELETE OWNER**
+<br/><br/> http://localhost:8080/#!/owners/1/delete - **DELETE OWNER**
 <br/> <img alt="owners-delete" src="https://imgur.com/sfbSAdP.png" height="420">
-<br/> http://localhost:8080/#!/owners/1/pet/1 - **DELETE PET**
+<br/><br/> http://localhost:8080/#!/owners/1/pet/1 - **DELETE PET**
 <br/> <img alt="pet-delete" src="https://imgur.com/jIUxRp6.png" height="420">
-
-## 3. 
