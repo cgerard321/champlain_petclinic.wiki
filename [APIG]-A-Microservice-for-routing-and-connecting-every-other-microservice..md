@@ -11,6 +11,7 @@ For testing the composite, you may run the test_all.bash:<br/>
 `./test_all.bash`<br/>
 
 ## 2. Testing urls
+Getting in JSON Format
 `http://locoalhost:80/api/gateway/owners`<br/>
 `http://locoalhost:80/api/gateway/owners/{id}`<br/>
 `http://locoalhost:80/api/gateway/owners/{id}/pets`<br/>
