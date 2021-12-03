@@ -11,12 +11,12 @@ For testing the composite, you may run the test_all.bash:<br/>
 `./test_all.bash`<br/>
 
 ## 2. Testing urls
-`http://locoalhost:80/api/gateway/owners`
-`http://locoalhost:80/api/gateway/owners/{id}`
-`http://locoalhost:80/api/gateway/owners/{id}/pets`
-`http://locoalhost:80/api/gateway/owners/{id}/pets/visits`
-`http://locoalhost:80/api/gateway/owners/{id}/pets/{id}/visits`
-http://locoalhost:80/api/gateway/owners/{id}/pets
+`http://locoalhost:80/api/gateway/owners`<br/>
+`http://locoalhost:80/api/gateway/owners/{id}`<br/>
+`http://locoalhost:80/api/gateway/owners/{id}/pets`<br/>
+`http://locoalhost:80/api/gateway/owners/{id}/pets/visits`<br/>
+`http://locoalhost:80/api/gateway/owners/{id}/pets/{id}/visits`<br/>
+`http://locoalhost:80/api/gateway/owners/{id}/pets`<br/>
 
 many more...
 
