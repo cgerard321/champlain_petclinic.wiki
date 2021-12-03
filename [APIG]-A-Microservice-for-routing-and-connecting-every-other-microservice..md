@@ -11,7 +11,14 @@ For testing the composite, you may run the test_all.bash:<br/>
 `./test_all.bash`<br/>
 
 ## 2. Testing urls
-Please refer to the other microservices for the different URLs.
+http://locoalhost:80/api/gateway/owners
+http://locoalhost:80/api/gateway/owners/{id}
+http://locoalhost:80/api/gateway/owners/{id}/pets
+http://locoalhost:80/api/gateway/owners/{id}/pets/visits
+http://locoalhost:80/api/gateway/owners/{id}/pets/{id}/visits
+http://locoalhost:80/api/gateway/owners/{id}/pets
+
+many more...
 
 ## 3. Implementations
 Please refer to the other microservices for the different methods.
